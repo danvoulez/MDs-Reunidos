@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://logline.world/schema/lllv.schema.json",
+  "title": "LLLV Document",
+  "type": "object",
+  "required": ["vector_id", "dim", "vector", "content_hash", "origin", "metadata", "generator", "model_version", "version"],
+  "properties": {
+    "vector_id": { "type": "string", "pattern": "^vector:[A-Za-z0-9_-]{6,}$" },
+    "dim": { "type": "integer", "minimum": 1, "maximum": 32768 },
+    "vector": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "number" }
+    },
+    "content_hash": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "signature": { "type": ["string", "null"], "pattern": "^ed25519:[0-9a-fA-F]+$" },
+    "public_key": { "type": ["string", "null"], "pattern": "^ed25519:[0-9a-fA-F]+$" },
+    "origin": {
+      "type": "object",
+      "required": ["timestamp"],
+      "properties": {
+        "file": { "type": ["string", "null"] },
+        "span_id": { "type": ["string", "null"] },
+        "line_range": { "type": ["string", "null"] },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "user": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "workflow": { "type": ["string", "null"] },
+        "flow": { "type": ["string", "null"] },
+        "chunk_type": { "type": ["string", "null"] },
+        "language": { "type": ["string", "null"] },
+        "tags": {
+          "type": ["array", "null"],
+          "items": { "type": "string", "minLength": 1 }
+        }
+      },
+      "additionalProperties": false
+    },
+    "generator": { "type": "string" },
+    "model_version": { "type": "string" },
+    "version": { "type": "integer", "minimum": 1 }
+  },
+  "additionalProperties": false
+}

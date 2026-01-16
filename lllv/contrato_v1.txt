@@ -1,0 +1,6 @@
+Contrato de Serviços LogLine
+Versão 1.0
+Data: 2025-09-01
+
+Este contrato estabelece os termos básicos para o uso do sistema LogLine.
+O sistema oferece processamento de vetores local-first com auditabilidade completa.

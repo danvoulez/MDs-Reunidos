@@ -1,0 +1,11 @@
+Contrato de Serviços LogLine Enterprise
+Versão 2.0
+Data: 2025-09-15
+
+Este documento substitui completamente a versão anterior do contrato.
+O LogLine Enterprise agora inclui:
+- Motor computável com Delta Semântico
+- Encoder transparente glass-box
+- Modo narrativo para análise temporal
+- Integração com OpenAI e outras APIs
+- Garantia de determinismo e reprodutibilidade
