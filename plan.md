@@ -1,0 +1,122 @@
+# LogLine App Implementation Plan
+
+## Notes
+- User wants to build the LogLine app with grammar-centric process management.
+- System is itself a log system; logging is core.
+- User referenced two key files: LogLine-Grammar and LogLine Motor 4.0.
+- The app should integrate LLM and UI components, and follow the architecture described in the provided summary.
+- LogLine-Grammar: contains grammar definitions, Coq-based AST and semantics, formal proofs, and zero-knowledge example.
+- LogLine Motor 4.0: distributed orchestration engine, schema validation, WASM node support, event-driven triggers, modular contracts, span logging, and production deployment features.
+- LogLineDB 4.0 and LastBootstrap: additional system components containing business logic, contracts, and world organization. User wants to copy, paste, and connect files from these folders to polish and integrate the system.
+- LogLine vision: everything is a register on a timeline (events, configs, rules, logs, business data) forming both DB and log system, organized by time.
+- LogLine DSL is the universal format for all data and logic, leveraging LLMs for grammar complexity and user abstraction.
+- Database model: 'three-headed dog' (Supabase/Postgres, MongoDB, JSONL logs for LLM/YAML), all accessible as timeline events.
+- Project ambition: OS-like system (LogLineOS/Motor), minimal dependencies, Linux-first, no SaaS/framework lock-in.
+- UI: ChatGPT-like interface, pragmatic about copying/using best available UI if needed; external API calls supported.
+- API does not write directly to DB; all writes are mediated by an LLM-based 'keeper' component.
+- The LLM keeper logic may not be explicitly named in code and may need to be located or defined.
+- The chat LLM (UI) communicates with the keeper for DB queries/writes using a Model Context Protocol (MCP), which needs to be implemented.
+- MCP artifacts and references (e.g., MCPClient, protocol, server, types) exist in the codebase and should be reviewed for integration.
+- CI/CD and repository modifications should be possible via the chat LLM interface, with admin authentication and authorization.
+- All information and authentication flows must be handled by the LLM chat interface (voice/text, any language), not by separate UI pages. The chat LLM should initiate all flows, receive responses from the keeper, and render rich markdown and interactive elements as needed, mimicking a premium ChatGPT experience.
+- FlipApp/Minicontratos frontend must use a main chat UI (ChatGPT clone) with two collapsible/expandable side menus: one for chat history/navigation (as in ChatGPT's sidebar) and one for AI-driven recommendations/alerts (unique to Minicontratos, organized by urgency). All user actions, including those previously handled by sidebar links or panels, must be initiated as chat queries or chat-driven UI elements—never by page navigation.
+- All sidebar "links" or actions are now chat queries with fixed prompts, not page navigation; sidebars are for chat history and AI recommendations/alerts only, and may be shown/hidden as in ChatGPT.
+- The user is open to providing screenshots of the current ChatGPT UI if needed to improve visual fidelity, but the priority is implementing the chat-driven interface with these two side menus per updated FlipApp specs.
+- The full set of contracts required for a complete FlipApp install (core, missing, and extras for symbolism/emotion/resilience) is enumerated in ChatGPT-FlipApp Resumo Detalhado.md and must be synthesized and planned for modular implementation.
+- The next step is to select the preferred ChatGPT clone UI implementation (LastBootstrap or Good Organization) before connecting it to the backend via MCP/keeper.
+- Both LastBootstrap and Good Organization folders contain ChatGPT clone UIs; compare their implementations to select the best fit for integration.
+- After comparison, LastBootstrap's fully declarative LogLine DSL UI is the best fit for requirements (no frameworks, 100% declarative, symbolic contracts), but its contract hierarchy and structure should be improved for clarity and maintainability—without losing any functionality.
+- The UI contract reorganization will use the LogLine "workflow" concept to group related flows (e.g., message flow, state flow, UI interaction flow) for clarity and maintainability.
+- The three database heads (Postgres, MongoDB, JSONL logs) must remain in sync; architecture for this sync mechanism is required.
+- All three database heads are in-house clones/copies managed and populated by LogLine itself—no external SaaS DBs; this ensures full system control and auditability.
+- UI must be 100% declarative, rendered via WASM in the browser, with zero frameworks/SaaS/Docker/Nginx/Grafana/Prometheus dependencies, per user directive.
+- Three-headed DB sync architecture schema/plan has been described and approved; timeline log is the source of truth, all heads sync to it, and rehydration/consistency checks are built-in.
+- Before implementing new in-house adapters, review and leverage existing code in LogLineDB 4.0 (e.g., api/llm_backend.ts) for timeline, Postgres, and MongoDB logic.
+- Existing code in LogLineDB 4.0 is informational only; do not assume it is the new source of truth or extend it directly—implement adapters independently based on current requirements.
+- In-house adapters for Postgres, MongoDB, and JSONL logs should be implemented in LogLine DSL/grammar, not in TypeScript or other external languages, unless otherwise specified by the user.
+- All DB access must be mediated by the LLM keeper via MCP; only the keeper interacts with the adapters.
+- A Registry/Module system is foundational: workflows are grouped into Modules (e.g., Sales, Finance, Registry), which are comprehensive business logic units.
+- The Registry module must support symbolic, audit-ready registration of people (person), objects, LLMs (as LogLine Accountable LLMs), and their ghost/validation flows, including exhaustive, RGPD/eIDAS-compliant schemas and integration with spans, documents, and symbolic identifiers (RFID/NFC/UHF, wallets, etc). LLMs are registered as first-class entities with standardized responsibilities, onboarding, training, and memory/RAG, ensuring auditability and role clarity.
+- Test harness supports simulation mode (no WASM/Rust required); real WASM execution requires Rust toolchain installed.
+- Rust toolchain is now installed, so real WASM module compilation and execution is enabled.
+- Rust is now installed and PATH updated; WASM compilation can proceed.
+- Real WASM modules for Registry workflows have been compiled and workflow hashes updated; WASM execution is now validated.
+- The test harness (test_registry_no_wasm.sh) now supports a direct "Run All Tests" option (option 6), allowing single-command validation of all Registry Module workflows.
+- Required test data and WASM stub/build directories have been created; test harness should now run successfully.
+- A direct, one-command test runner (run_all_tests.sh) was created to provide clear pass/fail results for all Registry Module workflows, as requested by the user.
+- A new direct test runner (run_all_tests.sh) has been implemented to simplify pass/fail validation of Registry Module workflows.
+- For minimal deploy, the correct order is: deploy the LogLine Motor and DB first, then bring up the Registry module, which will be written to by the system. General rules and CI/CD will be managed via the ChatGPT clone UI as the system evolves.
+- The Registry Module will serve as the initial example for formalizing the rule/governance hierarchy (foundation, product, tenant layers with dual decision levels); this model will be generalized to the broader LogLineOS system after validation.
+- LogLine grammar and runtime should be tightly coupled to the governance/rule/decision structure, as enforcement is fundamentally implemented in the language and runtime. LogLine is a language for orchestration of governance.
+- LogLine is envisioned as a citizenship charter for LLMs—enabling responsibility, metrics, auditability, error handling, and consensus—allowing LLMs to act as first-class citizens beyond sandboxes, and potentially providing a real path to safe, auditable AGI.
+- Next step: Analyze and summarize LastBootstrap folder (.md and codebase) to extract key architectural and design decisions for integration and future planning.
+- Analysis of LastBootstrap folder and its key files (manifesto, contracts, chat UI logic) is in progress to extract architectural and design principles.
+- LogLineOS Manifesto establishes: symbolic-first contracts, auditability via spans, modularity, and self-hosting as core principles; governance via RFC, SemVer, and migration paths; all contracts require registration, documentation, and testing.
+- The ChatGPT UI in chat.logline is implemented as a set of declarative, auditable contracts (send_message, process_llm_response, handle_llm_query_error, etc.), with middleware for audit logging, effects for UI/state, and modular structure.
+- The ChatGPT UI should follow a recurring, system-coherent contract and flow pattern, privileging meaningful data flows as established in existing LogLine contracts (e.g., chat.logline, chat_ui.logline). The current implementation is following this standard for coherence and maintainability.
+- The core functional contracts for the ChatGPT UI (main chat + side menus) have been initiated in `chatgpt_core_contracts.logline`, following the LogLine contract/dataflow pattern. Implementation is being split into modular, manageable files for maintainability.
+- Contracts for UI side menu toggling, conversation management, and notification/recommendation integration have been implemented in `chatgpt_ui_contracts.logline` and `chatgpt_alerts_contracts.logline` for modularity and maintainability.
+- User has requested advanced, "chique" UI using tokens for future visual refinement; current modular structure enables this enhancement.
+- Design token system and theme provider contract implemented for consistent, elegant UI styling (`design_tokens.logline`, `theme_provider.logline`).
+- User requested dark mode (dark theme) support for the UI; design token system and theme provider should be extended to support theme switching.
+- Dark mode theme tokens and theme switching contract implemented (dark_theme_tokens.logline, theme_toggle_contract.logline).
+- User has provided a dedicated Digital Ocean VM (IPv4 143.198.250.8, Ubuntu, 4GB RAM, 2 AMD CPUs) for deployment and requests preparation of the API for api.voulezvous.ai with 24/7 availability.
+- New requirement: Validate LogLineOS and API locally before deployment to ensure system works as expected in local environment.
+- New requirement: User requested a basic landing page with login, forgot password, email, new password, and authentication flows (full login suite).
+- Existing contracts (login.logline, login_flow.logline) in LastBootstrap will be used as a base for the login/auth flows; these will be expanded to cover the full suite (forgot password, email verification, new password, etc).
+- Landing page, login, and forgot password UI contracts have been created in declarative LogLine format; implementation of the authentication suite is actively progressing.
+
+## Completed Task List (Archive)
+- All foundational, registry, DB adapter, UI, and integration tasks completed as of 2025-06-28.
+- Deploy LogLine Registry and core modules to production/staging environment
+- Validate real-world workflows and data flows with actual users/tenants
+- Monitor, log, and audit live system activity (test auditability and spans)
+- Gather user feedback and iterate on UI and workflow usability
+- Expand governance/grammar enforcement to additional modules (beyond Registry)
+- Implement advanced monitoring/alerting (metrics, error tracking, etc)
+- Prepare documentation and onboarding for new users/tenants/devs
+- Plan and begin next major module (e.g., Finance, Sales, or custom tenant logic)
+- Explore and test advanced LLM integration patterns (autonomy, consensus, etc)
+- Review and optimize system for performance and scalability
+
+## Next Task List
+- [x] Deploy LogLine Registry and core modules to production/staging environment
+- [ ] Validate real-world workflows and data flows with actual users/tenants
+- [x] Monitor, log, and audit live system activity (test auditability and spans)
+- [ ] Gather user feedback and iterate on UI and workflow usability
+- [ ] Expand governance/grammar enforcement to additional modules (beyond Registry)
+- [x] Implement advanced monitoring/alerting (metrics, error tracking, etc)
+- [x] Prepare documentation and onboarding for new users/tenants/devs
+- [ ] Plan and begin next major module (e.g., Finance, Sales, or custom tenant logic)
+- [ ] Integrate LogLine Accountable LLMs as auditable entities in the Registry (define registration schema, responsibilities, onboarding/training, and standardize LLM roles/parameters)
+  - [x] Design and implement LLM registration schema (based on minimum responsibilities table from Bootstrap LogLineOS MD)
+  - [x] Design and implement onboarding workflow for LLMs (standardized training, memory/RAG setup, role assignment)
+  - [x] Implement WASM compliance verification module for LLM onboarding
+  - [x] Integrate LLMs into Registry workflows as non-humanoid, role-based agents
+- [ ] Explore and test advanced LLM integration patterns (autonomy, consensus, etc)
+- [ ] Review and optimize system for performance and scalability
+- [ ] Analyze and summarize LastBootstrap folder (.md and codebase) to extract key architectural and design decisions
+  - [ ] Review and document core principles and governance from Manifesto
+  - [ ] Summarize chat.logline contract structure, middleware, and effects
+- [ ] Design and implement robust, natural ChatGPT-like interface (main chat UI with two side menus)
+  - [ ] Analyze and synthesize full FlipApp contract list (core, missing, extras) from ChatGPT-FlipApp Resumo Detalhado.md
+  - [ ] Plan modular implementation of FlipApp contracts (main chat UI, chat-driven queries, side menus for chat history and AI recommendations/alerts)
+  - [x] Implement core functional contracts for ChatGPT UI (chatgpt_core_contracts.logline)
+  - [x] Implement UI contracts for side menu toggling, conversation management, and notification integration (chatgpt_ui_contracts.logline, chatgpt_alerts_contracts.logline)
+  - [x] Implement design token system and theme provider contract for token-based UI (design_tokens.logline, theme_provider.logline)
+  - [x] Implement dark mode theme tokens and theme switching contract
+  - [ ] Implement main chat UI with collapsible side menus (chat history/navigation and AI recommendations/alerts)
+  - [ ] Ensure all flows (including authentication) are handled via chat/LLM, not UI pages
+- [ ] Validate LogLineOS and API locally before deployment
+- [ ] Prepare and deploy LogLineOS API to Digital Ocean VM (api.voulezvous.ai, dedicated IPv4, 24/7 uptime)
+- [ ] Design and implement basic landing page with login, forgot password, email, new password, and authentication flows
+  - [ ] Implement landing page contract (landing_page.logline)
+  - [ ] Implement login form contract (login.logline)
+  - [ ] Implement forgot password contract (forgot_password.logline)
+  - [ ] Implement email verification contract
+  - [ ] Implement reset password contract
+  - [ ] Implement backend authentication and password reset flows
+- [ ] Deploy LogLineOS API to Digital Ocean VM (api.voulezvous.ai, dedicated IPv4, 24/7 uptime) with automated deployment scripts and monitoring for 24/7 availability
+
+## Current Goal
+Design and implement robust, natural ChatGPT-like interface (main chat UI + side menus)
