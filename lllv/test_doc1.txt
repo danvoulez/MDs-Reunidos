@@ -1,0 +1,1 @@
+LogLine é uma plataforma de computação vetorial local-first que permite processar e analisar dados de forma segura e auditável.

@@ -1,0 +1,18 @@
+[package]
+name = "lllv_store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+rusqlite = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+time = { workspace = true }
+walkdir = { workspace = true }
+lllv_core = { path = "../lllv_core" }
+aead = { workspace = true }
+chacha20poly1305 = { workspace = true }
+rand_core = { workspace = true }
+hex = { workspace = true }

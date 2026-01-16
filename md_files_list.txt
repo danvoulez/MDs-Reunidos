@@ -1,0 +1,577 @@
+# 1. The Language of Trust_ LogLine Protocol and Institutional Memory 2.md
+# 1. The Language of Trust_ LogLine Protocol and Institutional Memory 3.md
+# 1. The Language of Trust_ LogLine Protocol and Institutional Memory.md
+# 2. Computer as a Protocol_ TDLN, Semantic Chips, and DNA as a Ledger for Truth 2.md
+# 2. Computer as a Protocol_ TDLN, Semantic Chips, and DNA as a Ledger for Truth 3.md
+# 2. Computer as a Protocol_ TDLN, Semantic Chips, and DNA as a Ledger for Truth.md
+# 3. Physics-First Economics_ The Universal Business Ledger Specification 2.md
+# 3. Physics-First Economics_ The Universal Business Ledger Specification 3.md
+# 3. Physics-First Economics_ The Universal Business Ledger Specification.md
+# 5. The Trust Architecture_ Security, Governance, and Accountability Chains 2.md
+# 5. The Trust Architecture_ Security, Governance, and Accountability Chains 3.md
+# 5. The Trust Architecture_ Security, Governance, and Accountability Chains.md
+# 6. The Living System_ Trinity Architecture in Production 2.md
+# 6. The Living System_ Trinity Architecture in Production 3.md
+# 6. The Living System_ Trinity Architecture in Production.md
+**AI Coding Team - Complete Implementati.md
+01_manifesto.md
+10_AgentOS 2.md
+10_AgentOS.md
+12 2.md
+12 3.md
+12 4.md
+14.md
+15.md
+16 (1) 2.md
+16 (1).md
+17 2.md
+17.md
+19.md
+1_MVP_AgentOS_Fusion 2.md
+1_MVP_AgentOS_Fusion 3.md
+1_MVP_AgentOS_Fusion.md
+21.md
+22.md
+2_AgentOS_Fusion_FreshStart.md
+3_AgentOS_Fusion_FreshStart.md
+4_AgentOS_Fusion_FreshStart.md
+5_AgentOS_Fusion.md
+6_AgentOS.md
+7_AgentOS_Fusion.md
+8_AgentOS_Fusuion.md
+AGENT-ECONOMY-FULL-SPEC.md
+AI Server Architecture Access.md
+ANALISE-PROJETO-AVANCADO.md
+ANALISE_BACKEND.md
+API-CONTRACT.md
+ARCHITECTURE.md
+ATOMIC-AGENTS-LANGCHAIN-ANALYSIS.md
+Agent.md
+AgentOSOne_Funcionalidades_200_TEMAS_MELHORADO.md
+AgentOSOne_Roteiro_Narrativo_Story_Alt.md
+AgentOS_Wiki_Detalhada_Notion.md
+AgentOS_Wiki_Notion.md
+Agents.md
+BITNET LOGLINE DIALOGUE.md
+Banco de Ideias.md
+Blueprint 2.md
+Blueprint.md
+Blueprint_Automacao_Total_AgentOS.md
+CHATGPT - The LogLine Powerplant IMPLEMENTATION.md
+CHECKLIST.md
+CODEX RESPONSE.md
+COMO_FIZEMOS.md
+CONFORMANCE.md
+ChatGPT-!Enzimas Framework 2.md
+ChatGPT-!Enzimas Framework 3.md
+ChatGPT-!Enzimas Framework.md
+ChatGPT-AI Browser desenvolvimento.md
+ChatGPT-AI Server Architecture Access 2.md
+ChatGPT-AI Server Architecture Access.md
+ChatGPT-API 24h no Mac mini (1).md
+ChatGPT-API 24h no Mac mini.md
+ChatGPT-API WhatsApp Graph Integration.md
+ChatGPT-Abrir arquivos zipados.md
+ChatGPT-Acesso LogLineOS.md
+ChatGPT-Admin panel funcionalidades adicionais (1).md
+ChatGPT-Admin panel funcionalidades adicionais.md
+ChatGPT-AgentOS Design Request.md
+ChatGPT-AgentOS Framework Explicado.md
+ChatGPT-AgentOS Frontend Refatorado.md
+ChatGPT-AgentOS Fusion Projet AI.md
+ChatGPT-AgentOS LogLine Minicontratos.md
+ChatGPT-AgentOS LogLine Setup.md
+ChatGPT-AgentOS Login Screen Summary.md
+ChatGPT-AgentOS Project Visualization (1).md
+ChatGPT-AgentOS Project Visualization.md
+ChatGPT-AgentOS Render Deploy Test.md
+ChatGPT-AgentOS UI Design.md
+ChatGPT-AgentOS WhatsApp Estrutura.md
+ChatGPT-AgentOS by OpenAI Vision.md
+ChatGPT-Agents on iPhone.md
+ChatGPT-Ajuda com LogLine-Quantum.md
+ChatGPT-Ajudando a organizar ideias 2.md
+ChatGPT-Ajudando a organizar ideias.md
+ChatGPT-Ajuste de estrutura de projeto.md
+ChatGPT-Alternativas ao Tailscale.md
+ChatGPT-Alternativas ao VoulezVous.TV.md
+ChatGPT-App Minicontratos Supabase.md
+ChatGPT-App para captura VOX (1).md
+ChatGPT-App para captura VOX.md
+ChatGPT-App resumo e arquitetura.md
+ChatGPT-App with Sales Modules (1).md
+ChatGPT-Aria Motor e ideias.md
+ChatGPT-Arqueologia LogLine 2.md
+ChatGPT-Arqueologia LogLine.md
+ChatGPT-Arquitetura AgentOS Fusion.md
+ChatGPT-Arquitetura LogLine 2030.md
+ChatGPT-Arquitetura do Runtime LogLine (1) 2.md
+ChatGPT-Arquitetura do Runtime LogLine (1).md
+ChatGPT-Arquitetura do Runtime LogLine 2.md
+ChatGPT-Arquitetura do Runtime LogLine.md
+ChatGPT-Arquitetura expandida definida.md
+ChatGPT-Arquitetura tree line.md
+ChatGPT-Arquitetura voulezvous.tv.md
+ChatGPT-Atendimento WhatsApp e VV.md
+ChatGPT-Auth Implementation Plan 2.md
+ChatGPT-Auth Implementation Plan.md
+ChatGPT-Backend and Frontend Deployment.md
+ChatGPT-Backend and Frontend Integration.md
+ChatGPT-Backup de conversas ChatGPT.md
+ChatGPT-Banco de dados MongoDB.md
+ChatGPT-Bitnet LLM Automatizado 2.md
+ChatGPT-Bitnet LLM Automatizado.md
+ChatGPT-Blueprint Refinement Suggestions.md
+ChatGPT-Catedral no lixo.md
+ChatGPT-ChatGPT (1).md
+ChatGPT-ChatGPT Use Case Ideas.md
+ChatGPT-ChatGPT-like PWA project 2.md
+ChatGPT-ChatGPT-like PWA project 3.md
+ChatGPT-ChatGPT-like PWA project.md
+ChatGPT-ChatGPT.md
+ChatGPT-Clone WhatsApp Business.md
+ChatGPT-Como ensinar Gemini.md
+ChatGPT-Como ler logline no Mac.md
+ChatGPT-Como ter GitHub bonito.md
+ChatGPT-Conta-corrente e Agenda Pessoal.md
+ChatGPT-Create marketing video.md
+ChatGPT-Criar MCP de dados.md
+ChatGPT-Criar personagem.md
+ChatGPT-Criar roteiro md.md
+ChatGPT-Decreto Institucional v2.0 2.md
+ChatGPT-Decreto Institucional v2.0.md
+ChatGPT-Demo bootstrap script.md
+ChatGPT-Deploy Backend e Frontend.md
+ChatGPT-Deploy LogLine V2.md
+ChatGPT-Deploy Zip Packages.md
+ChatGPT-Descompactar arquivo zip.md
+ChatGPT-Descompactar e ler.md
+ChatGPT-Did something.md
+ChatGPT-Docker Project Optimization 2.md
+ChatGPT-Docker Project Optimization.md
+ChatGPT-Double motor orchestration (1).md
+ChatGPT-Double motor orchestration.md
+ChatGPT-Dreamy LogLine CLI (1) (1).md
+ChatGPT-Dreamy LogLine CLI (1) 2.md
+ChatGPT-Dreamy LogLine CLI (1).md
+ChatGPT-Dreamy LogLine CLI 2.md
+ChatGPT-Dreamy LogLine CLI.md
+ChatGPT-Dual-mode CLI design.md
+ChatGPT-Esclarecer significado de hp.md
+ChatGPT-Estoque e Fluxo Caixa.md
+ChatGPT-Estoque institucionalizado e fracionado (1) 2.md
+ChatGPT-Estoque institucionalizado e fracionado (1).md
+ChatGPT-Estoque institucionalizado e fracionado 2.md
+ChatGPT-Estoque institucionalizado e fracionado.md
+ChatGPT-Estrutura GitHub LogLineOS (1).md
+ChatGPT-Estrutura GitHub LogLineOS.md
+ChatGPT-Estrutura LogLineOS.md
+ChatGPT-Estrutura de arquivos aria_vm (1) 2.md
+ChatGPT-Estrutura de arquivos aria_vm (1).md
+ChatGPT-Estrutura de arquivos aria_vm.md
+ChatGPT-Estrutura de tabela.md
+ChatGPT-Estrutura do projeto.md
+ChatGPT-Estrutura do vvtv_os.md
+ChatGPT-Estrutura e Melhorias do Projeto.md
+ChatGPT-Estrutura institucional digital.md
+ChatGPT-Exausto e Organizado.md
+ChatGPT-Explicando AgentOS One.md
+ChatGPT-Fancy stamp prompt.md
+ChatGPT-Fire TV Stick + Minicomputador (1) 2.md
+ChatGPT-Fire TV Stick + Minicomputador (1).md
+ChatGPT-Fire TV Stick + Minicomputador 2.md
+ChatGPT-Fire TV Stick + Minicomputador.md
+ChatGPT-Firestick 4K ou LogLine.md
+ChatGPT-Flip A LogLine Funcionalidade 2.md
+ChatGPT-Flip A LogLine Funcionalidade.md
+ChatGPT-Flip App Arquitetura Detalhada (1) 2.md
+ChatGPT-Flip App Arquitetura Detalhada (1).md
+ChatGPT-Flip App Arquitetura Detalhada (2) 2.md
+ChatGPT-Flip App Arquitetura Detalhada (2).md
+ChatGPT-Flip App Arquitetura Detalhada 2.md
+ChatGPT-Flip App Arquitetura Detalhada.md
+ChatGPT-Flip App LogLine DSL 2.md
+ChatGPT-Flip App LogLine DSL.md
+ChatGPT-FlipApp Arquitetura e Recursos.md
+ChatGPT-FlipApp Deployment Setup (1).md
+ChatGPT-FlipApp Deployment Setup 2.md
+ChatGPT-FlipApp Deployment Setup.md
+ChatGPT-Forjador de spans diamante.md
+ChatGPT-Fornecedores Portugal MDPHP.md
+ChatGPT-Framework Microcidade Empresarial 2.md
+ChatGPT-Framework Microcidade Empresarial.md
+ChatGPT-Frontend Backend Integration Plan.md
+ChatGPT-Frontend Enhancement Request 2.md
+ChatGPT-Frontend Enhancement Request.md
+ChatGPT-Frontend Render Deploy Issues.md
+ChatGPT-Fusion Flip App Resumo.md
+ChatGPT-Ganhar dinheiro no lab.md
+ChatGPT-Generar archivo zip completo 2.md
+ChatGPT-Generar archivo zip completo.md
+ChatGPT-GitHub Copilot Extension Script.md
+ChatGPT-GitHub ESSP Playbook Insights.md
+ChatGPT-Ideias para Minicontratos 2.md
+ChatGPT-Ideias para Minicontratos.md
+ChatGPT-Iniciar LLM Farm.md
+ChatGPT-Instalador FlipApp Review.md
+ChatGPT-Instalar BitNet no Mac.md
+ChatGPT-Instalar GPT Custom.md
+ChatGPT-Instalar LogLineOS em NAS 2.md
+ChatGPT-Instalar LogLineOS em NAS.md
+ChatGPT-Integrate ChatGPT with Linear.md
+ChatGPT-JWT com Refresh Token.md
+ChatGPT-Join BitNet Folders Merge.md
+ChatGPT-LLM Framework Resumo.md
+ChatGPT-LLM com chamadas API iPhone 2.md
+ChatGPT-LLM com chamadas API iPhone.md
+ChatGPT-LLMs do FlipApp 2.md
+ChatGPT-LLMs do FlipApp.md
+ChatGPT-Leitura de arquivos sistema.md
+ChatGPT-Leitura de documento ODF.md
+ChatGPT-Leitura topologia Tailnet.md
+ChatGPT-Link Estafetas (1) 2.md
+ChatGPT-Link Estafetas (1).md
+ChatGPT-Link Estafetas 2.md
+ChatGPT-Link Estafetas.md
+ChatGPT-Log file analysis request 2.md
+ChatGPT-Log file analysis request 3.md
+ChatGPT-Log file analysis request.md
+ChatGPT-LogLine Ideia Especial 2.md
+ChatGPT-LogLine Ideia Especial.md
+ChatGPT-LogLine LLM Framework 2.md
+ChatGPT-LogLine LLM Framework.md
+ChatGPT-LogLine Linguagem para LLMs.md
+ChatGPT-LogLine Manifesto e Estrutura 2.md
+ChatGPT-LogLine Manifesto e Estrutura.md
+ChatGPT-LogLine Motor DEFINITIVO (1).md
+ChatGPT-LogLine Motor DEFINITIVO.md
+ChatGPT-LogLine Transformer Overview.md
+ChatGPT-LogLine VM Pacotes.md
+ChatGPT-LogLine blueprint analysis.md
+ChatGPT-LogLine e Minicontratos.md
+ChatGPT-LogLine explicada e implementada.md
+ChatGPT-LogLine trust system 2.md
+ChatGPT-LogLine trust system.md
+ChatGPT-LogLineGPT Desenvolvimento.md
+ChatGPT-LogLineOS em Logline encontrado (1).md
+ChatGPT-LogLineOS em Logline encontrado.md
+ChatGPT-LogLineOS onboarding e ID 2.md
+ChatGPT-LogLineOS onboarding e ID.md
+ChatGPT-Logline OS e tailwind.md
+ChatGPT-Logline como estrutura principal.md
+ChatGPT-MCP em LogLineOS 2.md
+ChatGPT-MCP em LogLineOS.md
+ChatGPT-Mapeamento SDK LogLine.md
+ChatGPT-Microcity GitHub Setup.md
+ChatGPT-Mini Blockchain para Contratos.md
+ChatGPT-MiniContratos Landing Design.md
+ChatGPT-Minicontratos 2030 Arquitetura.md
+ChatGPT-Modelo GitHub Empresarial 2.md
+ChatGPT-Modelo GitHub Empresarial.md
+ChatGPT-Modelo Portal Corporativo.md
+ChatGPT-Monorepo Rust modular.md
+ChatGPT-Multi-Tenant Agentic Solution.md
+ChatGPT-Multi-tenant SaaS Setup.md
+ChatGPT-Nascimentos AgentOS Fusion.md
+ChatGPT-Network of three TVs.md
+ChatGPT-New chat.md
+ChatGPT-Notebook LM funcionalidades.md
+ChatGPT-Onboarding Minicontratos Plataforma 2.md
+ChatGPT-Onboarding Minicontratos Plataforma.md
+ChatGPT-POC Medical Alert System.md
+ChatGPT-Pacote RevTeX LogLine.md
+ChatGPT-Pesquisa IA Browser.md
+ChatGPT-Plano AgentOS aprimorado.md
+ChatGPT-Plano Backend Atomic.md
+ChatGPT-Plano BitNet 8GB.md
+ChatGPT-Plano Geral VTV (1).md
+ChatGPT-Plano Geral VTV 2.md
+ChatGPT-Plano Geral VTV.md
+ChatGPT-Plano LogLine 2030.md
+ChatGPT-Plano VTV Resumo.md
+ChatGPT-Plano de Mensageria UBL.md
+ChatGPT-Plano de compra segura.md
+ChatGPT-Plano de conversa.md
+ChatGPT-Plano mestre soberano 2.md
+ChatGPT-Plano mestre soberano.md
+ChatGPT-Portal corporativo modular 01.md
+ChatGPT-Postman Notebook Challenge 2.md
+ChatGPT-Postman Notebook Challenge.md
+ChatGPT-Power of GitHub Apps.md
+ChatGPT-Problema com TV na rede.md
+ChatGPT-Projeto FlipMaster Estrutura (1) 2.md
+ChatGPT-Projeto FlipMaster Estrutura (1).md
+ChatGPT-Projeto FlipMaster Estrutura 2.md
+ChatGPT-Projeto FlipMaster Estrutura.md
+ChatGPT-Projeto Mini-Cidade MVP (1).md
+ChatGPT-Projeto Mini-Cidade MVP.md
+ChatGPT-Projeto NewFlip e LogLine.md
+ChatGPT-Prompt elaborado refinado.md
+ChatGPT-PromptOS Exemplo de Uso.md
+ChatGPT-Pronto para magia.md
+ChatGPT-Protein 2.md
+ChatGPT-Protein folding.md
+ChatGPT-README Extenso Resumo.md
+ChatGPT-Refazer app LogLine 2.md
+ChatGPT-Refazer app LogLine.md
+ChatGPT-Responsabilidades Chefe de Turno.md
+ChatGPT-Resumo BitNet LogLine.md
+ChatGPT-Resumo LogLine Quantum.md
+ChatGPT-Resumo da LogLine.md
+ChatGPT-Roteiro LogLine-llm do zero com producao de bibliotecas e objetivo spans diamante .md
+ChatGPT-Roteiro Update.md
+ChatGPT-Segredo do LogLine.md
+ChatGPT-Semantic column inventory.md
+ChatGPT-Sincronizar com Linear App.md
+ChatGPT-Sistema 100% .lll.md
+ChatGPT-Sistema de contratos-regra 2.md
+ChatGPT-Sistema de contratos-regra.md
+ChatGPT-Span de Trajetoria.md
+ChatGPT-Sphere-V6 LogLine DSL 2.md
+ChatGPT-Sphere-V6 LogLine DSL.md
+ChatGPT-Supabase Chat com LogLine (1) 2.md
+ChatGPT-Supabase Chat com LogLine (1).md
+ChatGPT-Supabase Chat com LogLine 2.md
+ChatGPT-Supabase Chat com LogLine.md
+ChatGPT-Supabase e LogLine DSL 2.md
+ChatGPT-Supabase e LogLine DSL.md
+ChatGPT-Supabase para VoulezVous 2.md
+ChatGPT-Supabase para VoulezVous.md
+ChatGPT-Sycophancy em GPT-4o.md
+ChatGPT-Tailscale e Wake-on-LAN.md
+ChatGPT-Texto com V10 a V13.md
+ChatGPT-Torne-se um Provider.md
+ChatGPT-Transformers Arquitetura e Impacto.md
+ChatGPT-UBL Ontologia Operacional.md
+ChatGPT-UBL Technical Specification Overview.md
+ChatGPT-Unir imagens verticalmente.md
+ChatGPT-Vantagens do Sistema Agentic.md
+ChatGPT-Vinheta intercalar Sora.md
+ChatGPT-Voulezvous Studio Funcionalidades.md
+ChatGPT-Voulezvous.tv Arquitetura e Infraestrutura.md
+ChatGPT-WhatsApp SDK Node.js.md
+ChatGPT-Windsurf file overview.md
+ChatGPT-Workflows Venda Assinaturas.md
+ChatGPT-Zip File Extraction Assistance.md
+ChatGPT-sim, pq acho que ficou muito ruim.md
+Chip as Code (1).md
+Chip as Code (2).md
+Chip as Code (3).md
+Chip as Code.md
+DIFF.md
+DeepSeek-# Aria VM - Analysis and Documen.md
+DeepSeek-Aria VM Workflow Automation Platform Overview.md
+DeepSeek-Estrutura de Spans como Campo Vetorial.md
+DeepSeek-Exploring Live Cam Platforms Similar to Flngster.md
+DeepSeek-Final Governance Module for Autonomous Systems.md
+DeepSeek-FlipApp Technical Architecture Deep Dive.md
+DeepSeek-Implementing MINICONTRATOS System with JSON Templates.md
+DeepSeek-LogLine Configuration and WASM Integration Guide.md
+DeepSeek-LogLine Health (1).md
+DeepSeek-LogLine Health (2).md
+DeepSeek-LogLine Health (3).md
+DeepSeek-LogLine Health (4).md
+DeepSeek-LogLine Health (5).md
+DeepSeek-LogLine Health (6).md
+DeepSeek-LogLine Health.md
+DeepSeek-LogLine Pipeline System Architecture Overview.md
+DeepSeek-LogLineOS Deployment Successful on Hetzner.md
+DeepSeek-LogLine_ Blood-in-the-Eyes Takeo 2.md
+DeepSeek-LogLine_ Blood-in-the-Eyes Takeo.md
+DeepSeek-LogLine_ Pobreza produtiva para AGI (2).md
+DeepSeek-Logline Parser Implementation and Analysis.md
+DeepSeek-MAPA INSTITUCIONAL_ FLIP + VIDEO SYSTEM + CLONES.md
+DeepSeek-PEG Grammar for Molecular Dynamics Simulations.md
+DeepSeek-Sistema de Ideias e Contratos com Supabase.md
+DeepSeek-Sua resposta anterior_  __Aqui e.md
+DeepSeek-Temporal Grammar Snapshots and Self-Adaptation Research.md
+DeepSeek-Treinamento de LLM em Mac Mini Limitado.md
+DeepSeek-VTV System Implementation Master Plan Steps.md
+ENTERPRISE-UPGRADE.md
+FUSIONFLIP_MEMORIA_TOTAL.md
+Fundamento Filosofico da Tecnologia LogLine (Refinado).md
+GEMINI - ARIA MOTOR.md
+GEMINI - LOGLINE MOTOR RUST.md
+GEMINI - LOGLINE QUANTUM MOTOR.md
+Historico de chat.md
+IDE Headless Roteiro.md
+INDEX.md
+INTEGRATION.md
+Ideias Motor.md
+LLAMA 6 (ex-Bitnet LogLine).md
+LLL_GRAMMAR.md
+LOGLINE-BLUEPRINT-OFFICIAL.md
+LOGLINE_MANIFESTO.md
+LedgerOS.md
+LogLine-llm.md
+LogLineOS_PORTAL_DOWNLOADS.md
+LogLineOS_v0_Scope_and_Release_Checklist.md
+LogLine_Discovery_Lab_Architecture_Overview.md
+LogLine_Whitepaper_Uniqueness_v1.md
+Manifesto_Monolito_Modular 2.md
+Manifesto_Monolito_Modular.md
+Manifesto_Privacidade_Identidade_Ativa_AgentOS 2.md
+Manifesto_Privacidade_Identidade_Ativa_AgentOS.md
+Minicontratos Ideias Motor.md
+Minicontratos Prompts 2.md
+PORTAL_LogLineOS.md
+PROMPT_015_COMANDO_UNIVERSAL_REFINADO 2.md
+PROMPT_015_COMANDO_UNIVERSAL_REFINADO.md
+PROMPT_017_FUSIONFLIP_IOS_FULL_MANUAL 2.md
+PROMPT_017_FUSIONFLIP_IOS_FULL_MANUAL 3.md
+PROMPT_017_FUSIONFLIP_IOS_FULL_MANUAL 4.md
+PROMPT_017_FUSIONFLIP_IOS_FULL_MANUAL.md
+PROMPT_017_FUSIONFLIP_IOS_REFINADO.md
+PROMPT_019_LOGS_EMOCIONAIS.md
+PROMPT_PHASE_FINAL.md
+PYPI-DEPLOYMENT-CHECKLIST.md
+Plano de conversa.md
+Plano de conversa2.md
+Plano llm-70b-logline.md
+Plano_PD_LogLine_v1.1 2.md
+PostgresOS.md
+Projeto Autossuficiencia - Plano de compra segura.md
+QUICK-START (1).md
+QUICK-START.md
+README (1).md
+README (2).md
+README (3).md
+README 10.md
+README 11.md
+README 2.md
+README 3.md
+README 4.md
+README 5.md
+README 6.md
+README 7.md
+README 8.md
+README 9.md
+README-LEDGER-INTERCOMPANY.md
+README_FOR_A_FRIEND_REFINED.md
+README_INSTALACAO.md
+README_LogLine180.md
+README_LogLineOS_REFINADO.md
+README_LogLineOS_Unified.md
+README_LogLine_Eficiencia (1).md
+README_LogLine_Eficiencia (2).md
+README_LogLine_Eficiencia.md
+README_LogLine_VSCode_Extension.md
+README_SYSTEM.md
+README_minicontratos_v0.1.0.md
+RESUMO-EXECUTIVO.md
+SEU CUZAO.md
+SPEC-UBL-ATOM.md
+SPEC-UBL-CORE.md
+SPEC-UBL-LEDGER.md
+SPEC-UBL-LINK.md
+SPEC-UBL-MEMBRANE.md
+SPEC-UBL-PACT.md
+SPEC-UBL-POLICY.md
+SPEC-UBL-RUNNER.md
+START_HERE.md
+SUMMARY (1).md
+SUMMARY.md
+TDLN-INTEGRATION.md
+The LogLine Motor, a semantic operating system born from a Human-AI partnership  (1).md
+The LogLine Motor, a semantic operating system born from a Human-AI partnership  (2).md
+The LogLine Motor, a semantic operating system born from a Human-AI partnership .md
+Treinamento LLM LogLine.md
+UBL-ATOM-BINDING.md
+UBL-BLUEPRINT-GLOBAL_FINAL_v1.0.1.md
+UBL-BLUEPRINT-GLOBAL_v2.md
+UBL-BLUEPRINT-GLOBAL_v5.md
+UBL-BLUEPRINT-WAR-GRADE_v1.2.0.md
+UBL-BOOTSTRAP-SCAN-REPORT.md
+UBL-Office-Architecture.md
+UBL-Pactum-Profile.md
+UBL-SPEC-001-CLEAN.md
+UBL-SPEC-001-COMPLETE.md
+UBL-SPEC-001-IMPLEMENTATION-NOTES (1).md
+UBL-SPEC-001-IMPLEMENTATION-NOTES.md
+UBL-SPEC-001-READING-GUIDE.md
+UBL-TDLN-PACTUM PROFILE.md
+UBL_Kit_V1.md
+Untitled document (2).md
+Untitled document 2.md
+Untitled document 3.md
+Untitled document 5.md
+VOX_Relatorio_Final 2.md
+VOX_Relatorio_Final.md
+VV_SISTEMA_Manual_Escalas_2025 2.md
+VV_SISTEMA_Manual_Escalas_2025.md
+Vectors - Leia arquivo JSONL (1).md
+Vectors - Leia arquivo JSONL.md
+Voulezvous.tv Arquitetura e Infraestrutura (1).md
+WAR_PLAN_SUMMARY.md
+Whatsapp feito.md
+Whitepaper.md
+agent_path_to_agi 2.md
+agent_path_to_agi.md
+agentos_history_full.md
+agentos_one_full_consolidated.md
+agentos_one_specification.md
+analise-agentes-implementados.md
+api_contract_fusion_flip.md
+coding_standards_fusion_flip.md
+cursor_implementar_o_dialogo_blueprint.md
+data_model_fusion_flip.md
+devops_pipeline_fusion_flip.md
+fusion_flip_app_spec_worldclass 2.md
+fusion_flip_app_spec_worldclass.md
+github_actions_full_reference.md
+lablab-docs-resumo.md
+ledger-aws-analysis.md
+log_line_blood_in_eyes_rewrite (1).md
+log_line_pure_engine_file_structure_and_stubs.md
+logline.md
+logline_blueprint_v1.md
+logline_browser_deep_scan.md
+logline_system_FINAL_All-in-One.md
+logline_trademark_package.md
+loglineos_projeto_geral (1).md
+loglineos_projeto_geral.md
+loglineos_runtime_dispatcher.md
+manifesto_constituicao_brasil.md
+manifesto_emocional_fusion_flip_app_completo 2.md
+manifesto_emocional_fusion_flip_app_completo.md
+manifesto_fusionflip 2.md
+manifesto_fusionflip.md
+manifesto_tecnico_fusion_flip_app 2.md
+manifesto_tecnico_fusion_flip_app.md
+manifesto_tecnico_fusion_flip_app_completo 2.md
+manifesto_tecnico_fusion_flip_app_completo.md
+manifesto_tecnico_fusion_flip_app_final 2.md
+manifesto_tecnico_fusion_flip_app_final.md
+master_roadmap_agentos20_updated 2.md
+master_roadmap_agentos20_updated.md
+master_roadmap_agentos_one 2.md
+master_roadmap_agentos_one.md
+melhorias-tecnicas-jsonatomic.md
+memoria_dan_completa.md
+memorias_com_briefing_llm_gateway_REFINADO 2.md
+memorias_com_briefing_llm_gateway_REFINADO 3.md
+memorias_com_briefing_llm_gateway_REFINADO 4.md
+memorias_com_briefing_llm_gateway_REFINADO.md
+minivault.md
+performance_capacity_fusion_flip 2.md
+performance_capacity_fusion_flip.md
+pioneer-action-plan.md
+plan.md
+plano-fusao-atualizado.md
+powerfarm_manifesto (1).md
+qa_test_matrix_fusion_flip.md
+respostas_llm_gateway_agentos.md
+spec_ariamotor_loglineos_supabase_timeline.md
+sprint_board_loglinebrowser.md
+sprint_plan_fusion_flip.md
+terremoto_prompts_agentos_autonomia 2.md
+terremoto_prompts_agentos_autonomia.md
+terremoto_prompts_agentos_expanded_en.md
+terremoto_prompts_agentos_expandido.md
+terremoto_prompts_agentos_ptbr_expandido.md
+threat_model_fusion_flip.md
+trust.charter.v1.md
+trust.invariants.v1.md
+ubl-rollup.md
+we .md
+wireframes_fusion_flip.md

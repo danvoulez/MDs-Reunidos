@@ -1,0 +1,26 @@
+# Rust
+/target
+Cargo.lock
+
+# IDEs
+.idea/
+.vscode/
+
+# Build artifacts
+*.o
+*.rlib
+*.so
+*.a
+*.dll
+*.dylib
+
+# Local data
+/keys/
+/out/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.lllv.index
+
+# Secrets
+.env
