@@ -1,0 +1,69 @@
+[package]
+name = "macos_agent"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "macOS observability agent - collects metrics and executes remote commands"
+
+[[bin]]
+name = "macos-agent"
+path = "src/main.rs"
+
+[dependencies]
+# Internal dependencies
+macos_common = { path = "../macos_common" }
+
+# Async runtime
+tokio = { workspace = true }
+
+# System metrics
+sysinfo = "0.31"
+heim = { version = "0.1", features = ["full"] }
+
+# gRPC client
+tonic = "0.11"
+prost = "0.12"
+
+# WebSocket
+tokio-tungstenite = "0.21"
+
+# HTTP client
+reqwest = { workspace = true }
+
+# Serialization
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+# CLI
+clap = { workspace = true }
+
+# Logging
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+# Error handling
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+
+# Security
+rustls = "0.22"
+jsonwebtoken = "9.2"
+
+# Screenshots (cross-platform)
+screenshots = "0.6"
+image = "0.25"
+
+# Config
+toml = "0.8"
+
+# Time
+time = { workspace = true }
+
+# Utilities
+uuid = { workspace = true }
+
+# macOS specific
+[target.'cfg(target_os = "macos")'.dependencies]
+core-foundation = "0.9"
+core-foundation-sys = "0.8"

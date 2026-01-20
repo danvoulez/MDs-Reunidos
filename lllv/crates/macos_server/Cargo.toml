@@ -1,0 +1,74 @@
+[package]
+name = "macos_server"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Central server for macOS remote observability and control"
+
+[[bin]]
+name = "macos-server"
+path = "src/main.rs"
+
+[dependencies]
+# Internal dependencies
+macos_common = { path = "../macos_common" }
+lllv_store = { path = "../lllv_store" }
+
+# Web framework
+axum = { workspace = true }
+tower = { workspace = true }
+tower-http = { version = "0.5", features = ["cors", "trace", "fs"] }
+
+# gRPC server
+tonic = "0.11"
+prost = "0.12"
+
+# WebSocket
+axum-tungstenite = "0.1"
+
+# Async runtime
+tokio = { workspace = true }
+
+# Database
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "postgres", "chrono"] }
+# Or use internal lllv_store
+
+# Serialization
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+# Logging
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+# Error handling
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+
+# Security
+rustls = "0.22"
+jsonwebtoken = "9.2"
+
+# CLI
+clap = { workspace = true }
+
+# Config
+toml = "0.8"
+
+# Time
+time = { workspace = true }
+chrono = "0.4"
+
+# Utilities
+uuid = { workspace = true }
+
+# Metrics
+prometheus = "0.13"
+
+# Notifications (optional)
+lettre = { version = "0.11", optional = true }
+
+[features]
+default = []
+email-alerts = ["lettre"]

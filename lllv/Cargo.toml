@@ -7,6 +7,9 @@ members = [
   "crates/lllv_index",
   "crates/lllv_api",
   "crates/lllv_formats",
+  "crates/macos_common",
+  "crates/macos_agent",
+  "crates/macos_server",
 ]
 resolver = "2"
 

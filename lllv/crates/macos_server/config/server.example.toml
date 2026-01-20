@@ -1,0 +1,33 @@
+# macOS Server Configuration Example
+
+# gRPC server bind address
+# 0.0.0.0 = listen on all interfaces
+# 127.0.0.1 = localhost only
+grpc_bind_addr = "0.0.0.0:50051"
+
+# HTTP/REST API bind address
+http_bind_addr = "0.0.0.0:8080"
+
+# Dashboard web UI bind address
+web_bind_addr = "0.0.0.0:3000"
+
+# Enable authentication (recommended for production)
+enable_auth = true
+
+# JWT secret for signing tokens
+# CHANGE THIS IN PRODUCTION!
+jwt_secret = "your-super-secret-jwt-key-change-me-in-production"
+
+# Database connection string (optional)
+# If not specified, uses in-memory storage
+# database_url = "postgres://user:password@localhost/macos_observability"
+
+# TLS certificate and key paths (optional, for HTTPS)
+# tls_cert_path = "/path/to/cert.pem"
+# tls_key_path = "/path/to/key.pem"
+
+# Log level: trace, debug, info, warn, error
+log_level = "info"
+
+# Enable Prometheus metrics endpoint
+enable_prometheus = true

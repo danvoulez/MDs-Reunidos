@@ -1,0 +1,208 @@
+syntax = "proto3";
+
+package macos_remote;
+
+// Main service for macOS remote observability and control
+service MacOSRemote {
+  // Bidirectional streaming of metrics
+  rpc StreamMetrics(stream MetricsRequest) returns (stream MetricsResponse);
+
+  // Execute a command remotely
+  rpc ExecuteCommand(CommandRequest) returns (CommandResponse);
+
+  // Capture screenshot
+  rpc CaptureScreen(ScreenCaptureRequest) returns (ScreenCaptureResponse);
+
+  // Stream system logs
+  rpc StreamLogs(LogStreamRequest) returns (stream LogEntry);
+
+  // Get current system status (one-time)
+  rpc GetSystemStatus(StatusRequest) returns (StatusResponse);
+
+  // Process management
+  rpc ManageProcess(ProcessManagementRequest) returns (ProcessManagementResponse);
+}
+
+// ===== Metrics Messages =====
+
+message MetricsRequest {
+  string agent_id = 1;
+  int64 timestamp = 2;
+  optional string hostname = 3;
+}
+
+message MetricsResponse {
+  int64 timestamp = 1;
+  SystemMetrics system = 2;
+  repeated ProcessMetrics processes = 3;
+  NetworkMetrics network = 4;
+  DiskMetrics disk = 5;
+}
+
+message SystemMetrics {
+  // CPU metrics
+  float cpu_usage_percent = 1;
+  repeated float cpu_per_core = 2;
+  optional float cpu_temperature = 3;
+  optional float cpu_frequency_mhz = 4;
+
+  // Memory metrics
+  uint64 memory_total_bytes = 5;
+  uint64 memory_used_bytes = 6;
+  uint64 memory_available_bytes = 7;
+  uint64 swap_total_bytes = 8;
+  uint64 swap_used_bytes = 9;
+
+  // System info
+  string os_version = 10;
+  int64 uptime_seconds = 11;
+  uint32 process_count = 12;
+}
+
+message ProcessMetrics {
+  uint32 pid = 1;
+  string name = 2;
+  string exe_path = 3;
+  float cpu_percent = 4;
+  uint64 memory_bytes = 5;
+  uint64 virtual_memory_bytes = 6;
+  int64 start_time = 7;
+  string status = 8;
+  optional string user = 9;
+}
+
+message NetworkMetrics {
+  uint64 bytes_sent = 1;
+  uint64 bytes_recv = 2;
+  uint64 packets_sent = 3;
+  uint64 packets_recv = 4;
+  uint32 active_connections = 5;
+  repeated NetworkInterface interfaces = 6;
+}
+
+message NetworkInterface {
+  string name = 1;
+  string ip_address = 2;
+  uint64 bytes_sent = 3;
+  uint64 bytes_recv = 4;
+  bool is_up = 5;
+}
+
+message DiskMetrics {
+  repeated DiskPartition partitions = 1;
+  uint64 total_read_bytes = 2;
+  uint64 total_write_bytes = 3;
+}
+
+message DiskPartition {
+  string mount_point = 1;
+  string device = 2;
+  uint64 total_bytes = 3;
+  uint64 used_bytes = 4;
+  uint64 available_bytes = 5;
+  float usage_percent = 6;
+  string filesystem_type = 7;
+}
+
+// ===== Command Execution Messages =====
+
+message CommandRequest {
+  string command = 1;
+  repeated string args = 2;
+  optional string working_dir = 3;
+  map<string, string> env = 4;
+  optional uint32 timeout_seconds = 5;
+  bool capture_output = 6;
+}
+
+message CommandResponse {
+  int32 exit_code = 1;
+  string stdout = 2;
+  string stderr = 3;
+  uint64 duration_ms = 4;
+  bool timed_out = 5;
+  optional string error = 6;
+}
+
+// ===== Screen Capture Messages =====
+
+message ScreenCaptureRequest {
+  uint32 display_index = 1;
+  optional uint32 quality = 2;  // 1-100, JPEG quality
+  optional string format = 3;   // "jpeg" or "png"
+}
+
+message ScreenCaptureResponse {
+  bytes image_data = 1;
+  uint32 width = 2;
+  uint32 height = 3;
+  string format = 4;
+  uint64 size_bytes = 5;
+}
+
+// ===== Log Streaming Messages =====
+
+message LogStreamRequest {
+  repeated string subsystems = 1;
+  optional string level = 2;        // "debug", "info", "warning", "error"
+  optional int64 since_timestamp = 3;
+  optional string process_name = 4;
+}
+
+message LogEntry {
+  int64 timestamp = 1;
+  string level = 2;
+  string subsystem = 3;
+  string category = 4;
+  string message = 5;
+  optional uint32 pid = 6;
+  optional string process_name = 7;
+}
+
+// ===== Status Messages =====
+
+message StatusRequest {
+  string agent_id = 1;
+}
+
+message StatusResponse {
+  string agent_id = 1;
+  string hostname = 2;
+  string os_version = 3;
+  int64 uptime_seconds = 4;
+  bool is_healthy = 5;
+  int64 last_check_timestamp = 6;
+  SystemMetrics current_metrics = 7;
+}
+
+// ===== Process Management Messages =====
+
+message ProcessManagementRequest {
+  enum Action {
+    START = 0;
+    STOP = 1;
+    RESTART = 2;
+    KILL = 3;
+  }
+
+  Action action = 1;
+  oneof target {
+    uint32 pid = 2;
+    string process_name = 3;
+    LaunchConfig launch = 4;
+  }
+}
+
+message LaunchConfig {
+  string command = 1;
+  repeated string args = 2;
+  optional string working_dir = 3;
+  map<string, string> env = 4;
+}
+
+message ProcessManagementResponse {
+  bool success = 1;
+  optional uint32 pid = 2;
+  optional string message = 3;
+  optional string error = 4;
+}

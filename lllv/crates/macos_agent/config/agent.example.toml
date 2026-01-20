@@ -1,0 +1,48 @@
+# macOS Agent Configuration Example
+
+# Unique identifier for this agent (generated if not specified)
+agent_id = "mac-mini-001"
+
+# Server endpoint to connect to
+# Use localhost for testing, or Tailscale/WireGuard IP for production
+server_endpoint = "http://192.168.1.100:50051"
+# Examples:
+# - Local: "http://localhost:50051"
+# - Tailscale: "http://100.64.0.2:50051"
+# - Production: "https://server.yourdomain.com:50051"
+
+# Authentication token (optional, required if server has auth enabled)
+auth_token = "your-jwt-token-here"
+
+# Metrics collection interval in seconds
+metrics_interval_secs = 5
+
+# Enable screenshot capture capability
+enable_screenshots = false
+
+# Enable remote command execution
+enable_command_execution = true
+
+# Whitelist of allowed commands (empty = all allowed)
+# Use with caution! Only whitelist commands you trust.
+command_whitelist = [
+    "echo",
+    "ls",
+    "ps",
+    "top",
+    "df",
+    "uptime",
+    "whoami",
+    # System commands
+    "launchctl",
+    "brew",
+    # Custom scripts
+    "/usr/local/bin/backup.sh",
+    "/usr/local/bin/restart-service.sh",
+]
+
+# TLS certificate path (optional, for secure connections)
+# tls_cert_path = "/path/to/cert.pem"
+
+# Log level: trace, debug, info, warn, error
+log_level = "info"
